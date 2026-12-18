@@ -1,0 +1,35 @@
+# Gradle / Build outputs
+.gradle/
+build/
+builds/
+dist/
+out/
+run/
+*.jar
+*.zip
+*.tar.gz
+*.log
+logs/
+
+# Local configs & secrets
+mc-ai-bridge.json
+client_secret.json
+token.json
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.local
+
+# IDE / OS / Cache
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+node_modules/

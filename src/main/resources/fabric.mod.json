@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "mc_mod_sync",
+  "version": "1.0.0",
+  "name": "好友模组同步器",
+  "description": "PreLaunch 启动前自动模组同步与游戏内热更新分发工具，支持一键拉取/推送房主端全套模组（快捷键 F8 / /modsync）。",
+  "authors": [
+    "没钱买面包のcn"
+  ],
+  "license": "MIT",
+  "icon": "assets/mc_mod_sync/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "preLaunch": [
+      "com.modsync.PreLaunchBootstrap"
+    ],
+    "main": [
+      "com.modsync.ModSyncMod"
+    ],
+    "client": [
+      "com.modsync.ModSyncClientMod"
+    ],
+    "modmenu": [
+      "com.modsync.ModSyncModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "mc_mod_sync.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.4",
+    "java": ">=17"
+  },
+  "suggests": {
+    "cnhub": "*"
+  }
+}
